@@ -16,7 +16,7 @@ export function Home({ basePath, completed, progressPercent, onStart }: HomeProp
         <h1>
           <span className="hero-accent">Hono 小説投稿サイト</span>
         </h1>
-        <p className="hero-sub">React + Hono + D1 で小説投稿・読書サイトを一から構築します。作品管理、章の追加、検索・タグ、ブックマーク、ログイン、CI/CD、Cloudflare デプロイまで13レッスンで学びます。</p>
+        <p className="hero-sub">React + Hono + D1 で小説投稿・読書サイトを一から構築します。作品管理、章の追加、検索・タグ、ブックマーク、ログイン、CI/CD、Cloudflare デプロイまで14レッスンで学びます。</p>
         <button className="btn-primary btn-large" onClick={onStart}>
           {progressPercent > 0 ? '学習を続ける' : '学習を始める'} →
         </button>

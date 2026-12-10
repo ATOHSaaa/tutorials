@@ -12,14 +12,14 @@ export const HONO_NOVEL_APP_COURSE = {
   sidebarTitle: 'Hono 小説投稿',
   heroAccent: 'Hono 小説投稿サイト',
   heroSub:
-    'React + Hono + D1 で小説投稿・読書サイトを一から構築します。作品管理、章の追加、検索・タグ、ブックマーク、ログイン、CI/CD、Cloudflare デプロイまで13レッスンで学びます。',
+    'React + Hono + D1 で小説投稿・読書サイトを一から構築します。作品管理、章の追加、検索・タグ、ブックマーク、ログイン、CI/CD、Cloudflare デプロイまで14レッスンで学びます。',
   feature1: '作品一覧、章管理、読書ビュー、ブックマークなど小説サイトの機能を段階的に実装する流れを追えます。',
   icon: '📖',
   logoIcon: '📖',
   section: 'practice',
   subtitle: '一から作る小説サイト',
   description:
-    'React + Hono + D1 で小説投稿サイトを一から構築。作品・章の CRUD、検索・タグ、ブックマーク、GitHub、CI/CD、Cloudflare デプロイまで13レッスンで学びます。',
+    'React + Hono + D1 で小説投稿サイトを一から構築。作品・章の CRUD、検索・タグ、ブックマーク、GitHub、CI/CD、Cloudflare デプロイまで14レッスンで学びます。',
   gradient: 'linear-gradient(135deg, #7c3aed, #a855f7)',
   quizTitle: 'Hono 小説投稿サイト',
   lessons: [
