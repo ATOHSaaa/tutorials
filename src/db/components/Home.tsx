@@ -19,7 +19,7 @@ export function Home({ basePath, completed, progressPercent, onStart }: HomeProp
           ゼロから学ぶ
         </h1>
         <p className="hero-sub">
-          データベースの仕組みから、テーブル設計・リレーションまで。SQL の前に知っておきたい基礎を10レッスンで学びます。
+          データベースの仕組みから、テーブル設計・リレーションまで。SQL の前に知っておきたい基礎を14レッスンで学びます。
           環境構築不要、今すぐ始められます。
         </p>
         <button className="btn-primary btn-large" onClick={onStart}>
